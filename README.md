@@ -2,7 +2,6 @@
 
 <p align="center">
   <b>Molecular Biotechnology · Human Genetics · Bioinformatics</b><br>
-  Following genetic variants from sequence to function.
 </p>
 
 <p align="center">
@@ -12,8 +11,8 @@
   <a href="mailto:laya.sajedimonfared@studenti.unimi.it"><img src="https://img.shields.io/badge/Email-141D34?style=for-the-badge" alt="Email"></a>
 </p>
 
-I completed my MSc in Molecular Biotechnology and Bioinformatics at the [University of Milan](https://www.unimi.it/en), with a research internship at [IRCCS Istituto Auxologico Italiano](https://www.auxologico.com/). I combine variant analysis with wet-lab experiments to understand how genetic changes contribute to disease.
+I completed my MSc in Molecular Biotechnology and Bioinformatics at the [University of Milan](https://www.unimi.it/en), with a research internship at [IRCCS Istituto Auxologico Italiano](https://www.auxologico.com/).
 
-- 🔬 **MSc thesis:** novel pathological mechanisms in congenital hypothyroidism ([details](https://laya-sm.github.io/thesis/))
+- 🔬 **MSc thesis:** Functional characterization of novel pathological mechanisms in patients with congenital hypothyroidism ([details](https://laya-sm.github.io/thesis/))
 - 🧫 **In the lab:** molecular cloning, mammalian cell culture, Western blotting, immunofluorescence
 - 💻 **At the computer:** R, RNA-seq analysis, ImageJ, GraphPad Prism, SnapGene
